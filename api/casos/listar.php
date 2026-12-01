@@ -1,3 +1,4 @@
+
 <?php
 
 require_once __DIR__ . '/../../includes/api.php';
@@ -11,10 +12,7 @@ $casos = db_todos("
         c.nombre AS nombreCaso,
         c.motivo_consulta AS motivo,
         c.area,
-        c.diagnostico,
-        c.antecedentes,
         c.datos_adicionales AS datosAdicionales,
-        c.fecha_registro AS fechaCreacion,
         c.estado
     FROM casos_clinicos c
     ORDER BY c.id_caso DESC
